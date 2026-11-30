@@ -1,6 +1,6 @@
 # vrboddhula — Verified Developer Profile
 
-> Certified by TechMonster · Profile updated 2026-11-26
+> Certified by TechMonster · Profile updated 2026-11-30
 
 ## Tracks
 
@@ -16,7 +16,7 @@
 | HFT & Low-Latency Engineering in C++ | [░░░░░░░░░░░░░░░] 0% | 🔵 On Track | [→ Full breakdown](./hft-low-latency/README.md) |
 | Math & Reasoning for Systems and Quant (Zero to Confident) | [░░░░░░░░░░░░░░░] 0% | 🔵 On Track | [→ Full breakdown](./math-foundations/README.md) |
 | Parallel Computing & Performance (CPU to GPU) | [░░░░░░░░░░░░░░░] 0% | 🔵 On Track | [→ Full breakdown](./parallel-performance/README.md) |
-| Python Core (Beginner to Advanced) | [░░░░░░░░░░░░░░░] 0% | 🔵 On Track | [→ Full breakdown](./python-core/README.md) |
+| Python Core (Beginner to Advanced) | [░░░░░░░░░░░░░░░] 0% | 🟡 Needs a Nudge | [→ Full breakdown](./python-core/README.md) |
 | Python Web & Backend Engineering | [░░░░░░░░░░░░░░░] 0% | 🔵 On Track | [→ Full breakdown](./python-web/README.md) |
 | Quant Trading — Mental Math, Probability & Market-Making | [░░░░░░░░░░░░░░░] 0% | 🔵 On Track | [→ Full breakdown](./quant-trader/README.md) |
 | Robotics & Humanoid Systems Engineering | [░░░░░░░░░░░░░░░] 0% | 🔵 On Track | [→ Full breakdown](./robotics-humanoid/README.md) |
