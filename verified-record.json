@@ -1,6 +1,6 @@
 {
   "student": "vrboddhula",
-  "generatedAt": "2026-11-26T00:16:37.3458697Z",
+  "generatedAt": "2026-11-30T00:17:24.0734452Z",
   "verifiedBy": "techmonster-dev",
   "tracks": [
     {
@@ -87,7 +87,7 @@
       "track": "python-core",
       "trackTitle": "Python Core (Beginner to Advanced)",
       "progressPct": 0,
-      "status": "on-track",
+      "status": "stuck",
       "verifiedCount": 0,
       "detailUrl": "./python-core/verified-record.json"
     },
