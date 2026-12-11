@@ -1,6 +1,6 @@
 # Frontend Engineering — Full Track Record
 
-**vrboddhula** · [← Back to profile](../README.md) · Updated 2026-12-10
+**vrboddhula** · [← Back to profile](../README.md) · Updated 2026-12-11
 
 ## Progress
 
@@ -10,97 +10,97 @@
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| Build a folder structure + `work/README.md` | ⬜ Not started | — | — | — |
-| Portfolio homepage written in Markdown | ⬜ Not started | — | — | — |
-| Clone + commit via the VS Code Source Control panel | ⬜ Not started | — | — | — |
-| Push your first repo to GitHub | ⬜ Not started | ❌ Failed | 2026-10-27 | [→](https://github.com/techmonster-dev-org/tm-student-vrboddhula-frontend/issues/3) |
-| Repo with a branch workflow demo | ⬜ Not started | — | — | — |
 | Create notes + demo screen recording | ⬜ Not started | ❌ Failed | 2026-10-27 | [→](https://github.com/techmonster-dev-org/tm-student-vrboddhula-frontend/issues/1) |
+| Repo with a branch workflow demo | ⬜ Not started | — | — | — |
+| Build a folder structure + `work/README.md` | ⬜ Not started | — | — | — |
+| Clone + commit via the VS Code Source Control panel | ⬜ Not started | — | — | — |
+| Portfolio homepage written in Markdown | ⬜ Not started | — | — | — |
 | Create a `work/README.md` personal page | ⬜ Not started | ❌ Failed | 2026-10-27 | [→](https://github.com/techmonster-dev-org/tm-student-vrboddhula-frontend/issues/2) |
+| Push your first repo to GitHub | ⬜ Not started | ❌ Failed | 2026-10-27 | [→](https://github.com/techmonster-dev-org/tm-student-vrboddhula-frontend/issues/3) |
 
 ## HTML & CSS
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
 | Simple Tailwind page | ⬜ Not started | — | — | — |
-| Pricing page | ⬜ Not started | — | — | — |
-| Contact form | ⬜ Not started | — | — | — |
-| Responsive landing page | ⬜ Not started | — | — | — |
-| Dark/light theme toggle | ⬜ Not started | — | — | — |
-| Button hover animation | ⬜ Not started | — | — | — |
-| 3x3 photo gallery | ⬜ Not started | — | — | — |
-| Profile + social links layout | ⬜ Not started | — | — | — |
-| Personal bio page | ⬜ Not started | — | — | — |
 | Custom color theme | ⬜ Not started | — | — | — |
-| Styled resume page | ⬜ Not started | — | — | — |
 | Tailwind navbar + hero | ⬜ Not started | — | — | — |
+| Pricing page | ⬜ Not started | — | — | — |
+| Dark/light theme toggle | ⬜ Not started | — | — | — |
+| Styled resume page | ⬜ Not started | — | — | — |
+| Personal bio page | ⬜ Not started | — | — | — |
+| Profile + social links layout | ⬜ Not started | — | — | — |
+| Contact form | ⬜ Not started | — | — | — |
+| Button hover animation | ⬜ Not started | — | — | — |
+| Responsive landing page | ⬜ Not started | — | — | — |
+| 3x3 photo gallery | ⬜ Not started | — | — | — |
 
 ## JavaScript Fundamentals
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| Todo list (localStorage) | ⬜ Not started | — | — | — |
 | Movie search (API) | ⬜ Not started | — | — | — |
-| Notes app | ⬜ Not started | — | — | — |
-| Event propagation demo | ⬜ Not started | — | — | — |
-| Search with debounce | ⬜ Not started | — | — | — |
-| User preferences app | ⬜ Not started | — | — | — |
-| Calculator | ⬜ Not started | — | — | — |
-| Stopwatch | ⬜ Not started | — | — | — |
-| Expense tracker | ⬜ Not started | — | — | — |
+| Todo list (localStorage) | ⬜ Not started | — | — | — |
 | Dictionary app (API) | ⬜ Not started | — | — | — |
-| Quiz app | ⬜ Not started | — | — | — |
-| Typing test app | ⬜ Not started | — | — | — |
+| Stopwatch | ⬜ Not started | — | — | — |
+| Random quote generator | ⬜ Not started | — | — | — |
+| Weather app (public API) | ⬜ Not started | — | — | — |
+| Event propagation demo | ⬜ Not started | — | — | — |
+| User preferences app | ⬜ Not started | — | — | — |
+| Search with debounce | ⬜ Not started | — | — | — |
+| Calculator | ⬜ Not started | — | — | — |
+| Digital clock | ⬜ Not started | — | — | — |
+| Color flipper | ⬜ Not started | — | — | — |
+| Portfolio website | ⬜ Not started | — | — | — |
+| Notes app | ⬜ Not started | — | — | — |
 | Drag & drop todo board | ⬜ Not started | — | — | — |
 | BMI calculator | ⬜ Not started | — | — | — |
-| Portfolio website | ⬜ Not started | — | — | — |
-| Digital clock | ⬜ Not started | — | — | — |
-| Random quote generator | ⬜ Not started | — | — | — |
+| Counter with save history | ⬜ Not started | — | — | — |
+| Quiz app | ⬜ Not started | — | — | — |
 | Password generator | ⬜ Not started | — | — | — |
-| Color flipper | ⬜ Not started | — | — | — |
+| Expense tracker | ⬜ Not started | — | — | — |
+| Typing test app | ⬜ Not started | — | — | — |
 | Image slider | ⬜ Not started | — | — | — |
 | Data visualization dashboard | ⬜ Not started | — | — | — |
-| Counter with save history | ⬜ Not started | — | — | — |
-| Weather app (public API) | ⬜ Not started | — | — | — |
 
 ## TypeScript
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| API fetch + TS typing | ⬜ Not started | — | — | — |
-| Rebuild quiz app in TS | ⬜ Not started | — | — | — |
-| TS utility functions library | ⬜ Not started | — | — | — |
-| Convert JS Calculator to TS | ⬜ Not started | — | — | — |
-| TypeScript Todo App | ⬜ Not started | — | — | — |
-| Weather app in TS | ⬜ Not started | — | — | — |
-| Data types playground | ⬜ Not started | — | — | — |
 | Form validation with TS | ⬜ Not started | — | — | — |
+| TS utility functions library | ⬜ Not started | — | — | — |
+| Weather app in TS | ⬜ Not started | — | — | — |
+| Convert JS Calculator to TS | ⬜ Not started | — | — | — |
 | Rebuild expense tracker in TS | ⬜ Not started | — | — | — |
+| TypeScript Todo App | ⬜ Not started | — | — | — |
+| Rebuild quiz app in TS | ⬜ Not started | — | — | — |
+| API fetch + TS typing | ⬜ Not started | — | — | — |
+| Data types playground | ⬜ Not started | — | — | — |
 | Portfolio rebuild in TS | ⬜ Not started | — | — | — |
 
 ## React & Next.js
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| Pagination list | ⬜ Not started | — | — | — |
-| Custom hooks library | ⬜ Not started | — | — | — |
-| Movie search | ⬜ Not started | — | — | — |
-| Notes app | ⬜ Not started | — | — | — |
-| Weather app | ⬜ Not started | — | — | — |
-| Deploy your app | ⬜ Not started | — | — | — |
-| Accordion | ⬜ Not started | — | — | — |
-| Counter app | ⬜ Not started | — | — | — |
-| First Next.js app | ⬜ Not started | — | — | — |
-| Weather app in Next | ⬜ Not started | — | — | — |
-| Form builder | ⬜ Not started | — | — | — |
-| Blog dynamic route | ⬜ Not started | — | — | — |
-| First React app | ⬜ Not started | — | — | — |
-| News feed (API) | ⬜ Not started | — | — | — |
 | Todo list | ⬜ Not started | — | — | — |
-| Recipe finder | ⬜ Not started | — | — | — |
 | Tabs UI | ⬜ Not started | — | — | — |
+| News feed (API) | ⬜ Not started | — | — | — |
 | GitHub user finder | ⬜ Not started | — | — | — |
+| Weather app | ⬜ Not started | — | — | — |
+| Accordion | ⬜ Not started | — | — | — |
+| Recipe finder | ⬜ Not started | — | — | — |
+| Custom hooks library | ⬜ Not started | — | — | — |
+| Notes app | ⬜ Not started | — | — | — |
+| Form builder | ⬜ Not started | — | — | — |
+| First Next.js app | ⬜ Not started | — | — | — |
+| Pagination list | ⬜ Not started | — | — | — |
 | Image gallery | ⬜ Not started | — | — | — |
+| Weather app in Next | ⬜ Not started | — | — | — |
+| Movie search | ⬜ Not started | — | — | — |
+| First React app | ⬜ Not started | — | — | — |
+| Counter app | ⬜ Not started | — | — | — |
+| Blog dynamic route | ⬜ Not started | — | — | — |
+| Deploy your app | ⬜ Not started | — | — | — |
 
 ---
 *Machine-readable proof with commit SHA anchors: [verified-record.json](./verified-record.json)*
