@@ -1,6 +1,6 @@
 # AI-Native / LLM Application Engineering — Full Track Record
 
-**vrboddhula** · [← Back to profile](../README.md) · Updated 2026-12-24
+**vrboddhula** · [← Back to profile](../README.md) · Updated 2026-12-25
 
 ## Progress
 
@@ -19,20 +19,20 @@
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
+| Semantic search over a document set using cosine similarity | ⬜ Not started | — | — | — |
+| Persist embeddings in pgvector and query top-k by similarity | ⬜ Not started | — | — | — |
+| Measure retrieval precision/recall on a small labeled query set | ⬜ Not started | — | — | — |
 | A chunker that splits docs sensibly, with a test showing retrieval-quality differences | ⬜ Not started | — | — | — |
 | A 'chat with your docs' app: retrieve, inject context, and cite sources | ⬜ Not started | ❌ Failed | 2026-10-27 | [→](https://github.com/techmonster-dev-org/tm-student-vrboddhula-ai-native-llm/issues/1) |
-| Measure retrieval precision/recall on a small labeled query set | ⬜ Not started | — | — | — |
-| Persist embeddings in pgvector and query top-k by similarity | ⬜ Not started | — | — | — |
-| Semantic search over a document set using cosine similarity | ⬜ Not started | — | — | — |
 
 ## Tool Use & Agents
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| Expose a small toolset as an MCP server and call it from a client | ⬜ Not started | — | — | — |
-| An assistant that calls 2-3 real tools (e.g. calculator, web lookup, DB query) | ⬜ Not started | — | — | — |
-| An agent that maintains and summarizes state across a long conversation | ⬜ Not started | — | — | — |
 | A multi-step agent that plans, acts, and knows when to stop | ⬜ Not started | — | — | — |
+| Expose a small toolset as an MCP server and call it from a client | ⬜ Not started | — | — | — |
+| An agent that maintains and summarizes state across a long conversation | ⬜ Not started | — | — | — |
+| An assistant that calls 2-3 real tools (e.g. calculator, web lookup, DB query) | ⬜ Not started | — | — | — |
 
 ## Evals, Safety & Production
 
